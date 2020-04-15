@@ -23,6 +23,3 @@ We will call some experienced people from the best of industry, who will share t
 
 # Prizes 
 Certificates and swags.
-
-# Our Sponsor and Partners
-https://skillshipfoundation.com/wp-home2/2020/03/LOGO-CodeChef-260-l.png
